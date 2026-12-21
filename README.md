@@ -20,6 +20,7 @@
 <p align="center">
   <a href="https://github.com/omar-y-abdi/furl-ctx/releases/latest"><img src="https://img.shields.io/github/v/release/omar-y-abdi/furl-ctx?sort=semver&color=blue" alt="Release"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-blue.svg" alt="License: Apache 2.0"></a>
+  <a href="https://glama.ai/mcp/servers/omar-y-abdi/furl-ctx"><img src="https://glama.ai/mcp/servers/omar-y-abdi/furl-ctx/badges/score.svg" alt="furl-ctx MCP server on Glama"></a>
 </p>
 
 <p align="center">
